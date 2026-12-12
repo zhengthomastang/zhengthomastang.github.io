@@ -1,11 +1,11 @@
 ---
-title: From Detection to Understanding: TAR and TAR-Bench for Multi-Task Traffic Anomaly Reasoning
+title: 'From Detection to Understanding: TAR and TAR-Bench for Multi-Task Traffic Anomaly Reasoning'
 collection: publications
 permalink: /publications/TAR
 date: 2026-12-10
 venue: 2026 Conference on Neural Information Processing Systems
 paperurl: https://arxiv.org/abs/2608.10317
-citation: Han Zhang, Yilin Zhao, Zaid Pervaiz Bhat, <b>Zheng Tang</b>, Varun Praveen, Vidya Nariyambut Murali, David C. Anastasiu and Tomasz Kornuta. "From Detection to Understanding: TAR and TAR-Bench for Multi-Task Traffic Anomaly Reasoning". <i>Proceedings of Conference on Neural Information Processing Systems (NeurIPS 2026)</i>. 2026.
+citation: 'Han Zhang, Yilin Zhao, Zaid Pervaiz Bhat, <b>Zheng Tang</b>, Varun Praveen, Vidya Nariyambut Murali, David C. Anastasiu and Tomasz Kornuta. "From Detection to Understanding: TAR and TAR-Bench for Multi-Task Traffic Anomaly Reasoning". <i>Proceedings of Conference on Neural Information Processing Systems (NeurIPS 2026)</i>. 2026.'
 authors: Han Zhang, Yilin Zhao, Zaid Pervaiz Bhat, Zheng Tang, Varun Praveen, Vidya Nariyambut Murali, David C. Anastasiu and Tomasz Kornuta
 venue_short: NeurIPS 2026
 image: /images/TAR_figure.png
