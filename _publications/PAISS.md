@@ -4,6 +4,7 @@ collection: publications
 permalink: /publications/PAISS
 date: 2026-12-11
 venue: 2026 Conference on Neural Information Processing Systems
+paperurl: https://arxiv.org/abs/2610.02580
 citation: 'Yuxing Wang, Yizhou Wang, Anqi Li, Shuo Wang, Sameer Satish Pusegaonkar, Haoquan Liang, Jiajun Li, Shenxin Jiang, Jianhe Yuan, Shangru Li, Tongwei Dai, Zihao Chen, David C. Anastasiu, Sujit Biswas, Xunlei Wu and <b>Zheng Tang</b>. "Physical AI Smart Spaces: A Large-Scale Benchmark for Multi-Camera 3D Perception in Smart Spaces". <i>Proceedings of Conference on Neural Information Processing Systems (NeurIPS 2026)</i>. 2026.'
 authors: Yuxing Wang, Yizhou Wang, Anqi Li, Shuo Wang, Sameer Satish Pusegaonkar, Haoquan Liang, Jiajun Li, Shenxin Jiang, Jianhe Yuan, Shangru Li, Tongwei Dai, Zihao Chen, David C. Anastasiu, Sujit Biswas, Xunlei Wu and Zheng Tang
 venue_short: NeurIPS 2026
