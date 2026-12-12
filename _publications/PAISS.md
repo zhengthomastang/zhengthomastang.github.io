@@ -10,10 +10,12 @@ venue_short: NeurIPS 2026
 image: /images/PAISS_figure.png
 excerpt: PhysicalAI-SmartSpaces is a benchmark for multi-class, multi-camera 3D perception in indoor environments.
 resources:
+- label: Paper
+  url: https://arxiv.org/abs/2610.02580
 - label: Dataset
   url: https://huggingface.co/datasets/nvidia/PhysicalAI-SmartSpaces
-- label: Conference
-  url: https://neurips.cc/
+- label: Website
+  url: https://www.aicitychallenge.org/2026-track1/
 ---
 
 {% include publication-links.html publication=page %}
