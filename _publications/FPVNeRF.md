@@ -1,7 +1,7 @@
 ---
 title: Radiance Field Learners As UAV First-Person Viewers
 collection: publications
-permalink: /publication/FPVNeRF
+permalink: /publications/FPVNeRF
 date: 2024-09-29
 venue: 2024 European Conference on Computer Vision
 paperurl: https://arxiv.org/abs/2408.05533
