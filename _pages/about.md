@@ -15,7 +15,7 @@ Previously, I was a Senior Deep Learning Engineer on [NVIDIA](https://www.nvidia
 
 Earlier, I was an Applied Scientist on [Amazon One](https://one.amazon.com/) (2019–2021), developing biometric recognition methods. I earned my Ph.D. in [Electrical & Computer Engineering](https://www.ece.uw.edu/) from the [University of Washington](https://www.washington.edu/) in 2019.
 
-Since 2020, I have led the organizing committee for the [AI City Challenge](https://www.aicitychallenge.org/) at CVPR, ICCV, and ECCV, which has attracted approximately 2,500 team registrations from 48 countries and regions across ten editions. I also serve as an Area Chair for [ACM Multimedia](https://acmmm.org/) and previously served as a Senior Area Editor for [*IEEE Transactions on Circuits and Systems for Video Technology* (T-CSVT)](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=76) (2025–2026).
+I serve as an Area Chair for [ACM Multimedia](https://acmmm.org/) (since 2024) and previously served as a Senior Area Editor for [*IEEE Transactions on Circuits and Systems for Video Technology* (T-CSVT)](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=76) (2025–2026). From 2020 to 2026, I also led the organizing committee for the [AI City Challenge](https://www.aicitychallenge.org/) at CVPR, ICCV, and ECCV, which attracted approximately 2,500 team registrations from 48 countries and regions across ten editions.
 
 ## <i class="fa fa-fw fa-rss "></i> News ##
 
