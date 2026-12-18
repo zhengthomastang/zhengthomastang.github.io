@@ -9,21 +9,23 @@ redirect_from:
 ---
 # About
 
-I'm **Zheng (Thomas) Tang**, a Senior Deep Learning Engineer in [NVIDIA](https://www.nvidia.com/en-us/)'s Cosmos Engineering team. I work on multimodal models, vision-language post-training, and evaluation, spanning data selection, training, benchmarking, and deployment.
+I'm **Zheng (Thomas) Tang**, a Staff Machine Learning Engineer in [Google](https://www.google.com/)'s Core ML team. I work on [MaxText](https://github.com/AI-Hypercomputer/maxtext), an open-source, scalable framework in Python and [JAX](https://docs.jax.dev/) for large-scale language and multimodal model training across Google Cloud TPUs and GPUs.
 
-My recent work includes:
+Previously, I was a Senior Deep Learning Engineer in [NVIDIA](https://www.nvidia.com/en-us/)'s Cosmos Engineering team (2021–2026), working on multimodal models, vision-language post-training, and evaluation across data selection, training, benchmarking, and deployment. Highlights from my time at NVIDIA include:
 
 - **Video search and data-efficient learning.** Developed multimodal search for the [VSS Blueprint](https://docs.nvidia.com/vss), Cosmos3 VLM post-training workflows, and DEFT. The DEFT pipeline exceeded full-data retrieval quality with 37.5% of the training data and 64% less training time.
-- **Physical AI evaluation.** Lead Cosmos physics and geometry benchmarking and drive VLM counting evaluation. Led [PhysicalAI-SmartSpaces (PAISS)](https://huggingface.co/datasets/nvidia/PhysicalAI-SmartSpaces) release and evaluation (900K+ Hugging Face downloads) and contributed evaluation infrastructure for [VANTAGE-Bench](https://huggingface.co/datasets/nvidia/PhysicalAI-VANTAGE-Bench) and [Traffic Anomaly Reasoning (TAR)](https://huggingface.co/datasets/nvidia/PhysicalAI-Traffic-Anomaly-Reasoning).
+- **Physical AI evaluation.** Led Cosmos physics and geometry benchmarking and drove VLM counting evaluation. Led [PhysicalAI-SmartSpaces (PAISS)](https://huggingface.co/datasets/nvidia/PhysicalAI-SmartSpaces) release and evaluation (1M+ Hugging Face downloads) and contributed evaluation infrastructure for [VANTAGE-Bench](https://huggingface.co/datasets/nvidia/PhysicalAI-VANTAGE-Bench) and [Traffic Anomaly Reasoning (TAR)](https://huggingface.co/datasets/nvidia/PhysicalAI-Traffic-Anomaly-Reasoning).
 - **Multi-camera 3D perception.** Tech-led perception development for the [Mega Omniverse Blueprint](https://blogs.nvidia.com/blog/mega-omniverse-blueprint/), demonstrated at CES and GTC 2025.
 
-Previously, I was an Applied Scientist on [Amazon One](https://one.amazon.com/) (2019–2021), developing biometric recognition methods. I earned my Ph.D. in [Electrical & Computer Engineering](https://www.ece.uw.edu/) from the [University of Washington](https://www.washington.edu/) in 2019.
+Earlier, I was an Applied Scientist on [Amazon One](https://one.amazon.com/) (2019–2021), developing biometric recognition methods. I earned my Ph.D. in [Electrical & Computer Engineering](https://www.ece.uw.edu/) from the [University of Washington](https://www.washington.edu/) in 2019.
 
 I have led the [AI City Challenge](https://www.aicitychallenge.org/) organizing committee at CVPR, ICCV, and ECCV since 2020. Across ten editions, the challenge has attracted approximately 2,500 team registrations from 48 countries and regions. I also serve as a Senior Area Editor for [*IEEE Transactions on Circuits and Systems for Video Technology* (T-CSVT)](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=76).
 
 ## <i class="fa fa-fw fa-rss "></i> News ##
 
 <ul style="width: auto; height: 300px; overflow: auto">
+
+  <li><b>[Dec. 2026]</b> <a href="/posts/2026/12/blog-post-1/">Joined Google's Core ML team</a> as a Staff Machine Learning Engineer, working on <a href="https://github.com/AI-Hypercomputer/maxtext">MaxText</a> for scalable JAX-based model training</li>
 
   <li><b>[Nov. 2026]</b> Our internal paper based on the <a href="https://huggingface.co/datasets/nvidia/PhysicalAI-SmartSpaces">PhysicalAI-SmartSpaces (PAISS) dataset</a> received the Best Paper Award in the Robotics, Vision and Autonomous Vehicles category at NTECH 2026, NVIDIA's annual internal conference. A separate <a href="/publications/PAISS">NeurIPS 2026 paper</a> uses the same dataset</li>
 

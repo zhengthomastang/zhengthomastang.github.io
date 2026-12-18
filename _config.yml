@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Dr. Zheng (Thomas) Tang"
 title_separator          : "-"
 name                     : &name "Dr. Zheng (Thomas) Tang"
-description              : &description "Senior Deep Learning Engineer at NVIDIA"
+description              : &description "Staff Machine Learning Engineer at Google"
 url                      : https://zhengthomastang.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "zhengthomastang.github.io"
@@ -83,11 +83,12 @@ author:
   name             : "Dr. Zheng (Thomas) Tang"
   avatar           : "profile_2026.png"
   avatar_crop      : false
-  bio              : "Senior Deep Learning Engineer at NVIDIA | ex-Amazon | UW Ph.D."
-  location         : "Redmond, Washington"
+  bio              : "Staff Machine Learning Engineer at Google | ex-NVIDIA | ex-Amazon | UW Ph.D."
+  location         : "Kirkland, Washington"
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=zXP1CZwAAAAJ&hl=en"
+  openreview       : "https://openreview.net/profile?id=~Zheng_Tang1"
   email            : "tangzhengthomas@gmail.com"
   researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
   uri              :
